@@ -172,6 +172,187 @@
 .project-card__link--secondary:hover {
   color: var(--on-surface);
 }
+.project-card__link--info {
+  color: var(--primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+}
+.project-card__link--info:hover {
+  color: var(--secondary);
+}
+
+/* Modal Backdrop */
+.project-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 8, 16, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: var(--gutter);
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* Modal Content Box */
+.project-modal__content {
+  background: #15121b; /* Solid surface background */
+  color: var(--on-surface);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  width: 100%;
+  max-width: 900px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 30px 80px rgba(139, 92, 246, 0.3);
+  animation: scaleUp 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Close Button */
+.project-modal__close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--on-surface-var);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+  z-index: 10;
+}
+.project-modal__close:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--on-surface);
+  transform: rotate(90deg);
+}
+
+/* Modal Body */
+.project-modal__body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Image section in modal */
+.project-modal__img-wrap {
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+  position: relative;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.project-modal__img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Details section in modal */
+.project-modal__details {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.project-modal__category {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--secondary);
+  letter-spacing: 0.1em;
+}
+.project-modal__title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--on-surface);
+}
+.project-modal__desc {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--on-surface-var);
+}
+
+/* Sections */
+.project-modal__section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.project-modal__section h4 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--on-surface);
+  position: relative;
+  padding-left: 12px;
+}
+.project-modal__section h4::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 3px;
+  height: 14px;
+  background: var(--secondary);
+  border-radius: 2px;
+}
+.project-modal__section ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.project-modal__section li {
+  font-size: 14px;
+  color: var(--on-surface-var);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
+}
+.project-modal__section li .check-icon {
+  color: #10B981; /* Green */
+  font-size: 18px;
+  flex-shrink: 0;
+}
+.project-modal__section li .star-icon {
+  color: #F59E0B; /* Amber */
+  font-size: 18px;
+  flex-shrink: 0;
+}
+.project-modal__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Links */
+.project-modal__links {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes scaleUp {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
 
 /* Responsive */
 @media (max-width: 900px) {
@@ -183,5 +364,25 @@
   .project-card--featured .project-card__img-wrap {
     width: 100%;
     height: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .project-modal__img-wrap {
+    height: 240px;
+  }
+  .project-modal__details {
+    padding: 24px;
+  }
+  .project-modal__title {
+    font-size: 24px;
+  }
+  .project-modal__links {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .project-modal__links a {
+    width: 100%;
+    justify-content: center;
   }
 }
