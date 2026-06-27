@@ -1,16 +1,89 @@
-# React + Vite
+# Muhammad Junaid Munir — Frontend Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, interactive portfolio website designed to showcase projects, skills, and professional experience. Built with React.js, Vite, Vanilla CSS, and custom WebGL fragment shaders for high-end aesthetics.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Key Features
 
-## React Compiler
+* **WebGL Interactive Background**: A custom WebGL shader background responsive to cursor movements.
+* **Modular Mock Data**: Completely decoupled configuration data (`src/data/`) for easy backend integration.
+* **Immersive Details Modal**: Dynamic modal overlay built using React Portals to present full project briefs (Features, Stack, Highlights) without layout shifts or stacking context bugs.
+* **Technical Arsenal Grid**: High-performance SVG technology cards with custom dynamic glow overlays and hover details.
+* **Interactive Timeline**: Responsive chronological overview of professional experience and achievements.
+* **Fully Responsive**: Highly optimized styling matching mobile, tablet, and desktop screens.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Core**: React.js 19, Vite 8, JavaScript (ES6+)
+* **Styling**: Vanilla CSS, Glassmorphic panels, keyframe micro-animations
+* **Graphics**: HTML5 Canvas, WebGL Fragment Shaders
+* **Utilities**: React Portals (Modal overlay), Intersection Observer API (Scroll animations)
+
+---
+
+## 📁 Directory Structure
+
+```bash
+junaid-portfolio/
+├── public/                 # Static assets, logos, and project screenshots
+├── src/
+│   ├── components/         # UI rendering layer
+│   │   ├── icons/          # Modular React SVG components
+│   │   ├── Contact.jsx
+│   │   ├── Experience.jsx
+│   │   ├── Footer.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── Projects.jsx
+│   │   ├── ShaderBackground.jsx
+│   │   └── Skills.jsx
+│   ├── data/               # Configuration data modules
+│   │   ├── contact.js
+│   │   ├── experience.js
+│   │   ├── footer.js
+│   │   ├── hero.js
+│   │   ├── navigation.js
+│   │   ├── projects.js
+│   │   └── skills.js
+│   ├── App.jsx             # Root layout container
+│   ├── index.css           # Global design system & theme tokens
+│   └── main.jsx            # Application entrypoint
+├── package.json
+└── README.md
+```
+
+---
+
+## 💻 Getting Started
+
+### Prerequisites
+
+* [Node.js](https://nodejs.org/) (v18.0.0 or higher recommended)
+* npm (v9.0.0 or higher)
+
+### Installation
+
+1. Clone the repository or navigate to the project directory:
+   ```bash
+   cd junaid-portfolio
+   ```
+
+2. Install the dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the local development server:
+   ```bash
+   npm run dev
+   ```
+   Open the address printed in the terminal (usually `http://localhost:5173` or `http://localhost:5174`) in your browser.
+
+4. Build the application for production:
+   ```bash
+   npm run build
+   ```
+   The production-ready assets will be generated inside the `/dist` directory.
