@@ -75,15 +75,3 @@ junaid-portfolio/
    ```bash
    npm install
    ```
-
-3. Start the local development server:
-   ```bash
-   npm run dev
-   ```
-   Open the address printed in the terminal (usually `http://localhost:5173` or `http://localhost:5174`) in your browser.
-
-4. Build the application for production:
-   ```bash
-   npm run build
-   ```
-   The production-ready assets will be generated inside the `/dist` directory.
