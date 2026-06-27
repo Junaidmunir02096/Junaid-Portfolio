@@ -10,7 +10,6 @@ import Footer from './components/Footer';
 import './App.css';
 
 function App() {
-  // Intersection Observer for reveal animations
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -32,13 +31,8 @@ function App() {
 
   return (
     <>
-      {/* Animated WebGL Background */}
       <ShaderBackground />
-
-      {/* Navigation */}
       <Navbar />
-
-      {/* Main Content */}
       <main>
         <Hero />
         <Projects />
@@ -46,8 +40,6 @@ function App() {
         <Experience />
         <Contact />
       </main>
-
-      {/* Footer */}
       <Footer />
     </>
   );

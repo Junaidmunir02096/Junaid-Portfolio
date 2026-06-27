@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
+import { contactInfo } from '../data/contact';
 import './Contact.css';
 
 const Contact = () => {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' });
-  const [status, setStatus] = useState(null); // null | 'sending' | 'sent' | 'error'
+  const [status, setStatus] = useState(null);
 
   const handleChange = (e) => {
     setForm(prev => ({ ...prev, [e.target.id]: e.target.value }));
@@ -12,34 +13,12 @@ const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     setStatus('sending');
-    // Simulate sending (replace with EmailJS or backend)
     setTimeout(() => {
       setStatus('sent');
       setForm({ name: '', email: '', subject: '', message: '' });
       setTimeout(() => setStatus(null), 5000);
     }, 1500);
   };
-
-  const contactInfo = [
-    {
-      icon: 'mail',
-      label: 'Email',
-      value: 'junaidmuneer9549@gmail.com',
-      href: 'mailto:junaidmuneer9549@gmail.com',
-    },
-    {
-      icon: 'code',
-      label: 'GitHub',
-      value: 'github.com/Junaidmunir02096',
-      href: 'https://github.com/Junaidmunir02096',
-    },
-    {
-      icon: 'work',
-      label: 'LinkedIn',
-      value: 'linkedin.com/in/muhammad-junaid-munir02096',
-      href: 'https://www.linkedin.com/in/muhammad-junaid-munir02096/',
-    },
-  ];
 
   return (
     <section className="contact reveal" id="contact">
@@ -52,7 +31,6 @@ const Contact = () => {
       </div>
 
       <div className="contact__layout">
-        {/* Info Cards */}
         <div className="contact__info">
           {contactInfo.map(item => (
             <a
@@ -73,7 +51,6 @@ const Contact = () => {
             </a>
           ))}
 
-          {/* Availability Badge */}
           <div className="contact__avail glass-panel">
             <div className="contact__avail-dot" />
             <div>
@@ -83,7 +60,6 @@ const Contact = () => {
           </div>
         </div>
 
-        {/* Form */}
         <form className="contact__form glass-panel" onSubmit={handleSubmit} noValidate>
           <div className="contact__form-row">
             <div className="contact__field">
