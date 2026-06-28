@@ -43,8 +43,8 @@ const Hero = () => {
         </div>
 
         <h1 className="hero__headline text-gradient">
-          Crafting Scalable<br />
-          Digital Experiences
+          Building Fast &<br />
+          Optimized Web & Apps
         </h1>
 
         <p className="hero__typed">
