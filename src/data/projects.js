@@ -4,10 +4,10 @@ export const projects = [
     title: 'LifeStream — Blood Donation Platform',
     description: 'A responsive web platform designed to streamline blood donation requests and scheduling. Facilitates quick connections between active donors, hospitals, and recipients with real-time filtering.',
     image: '/project_blood_donation.png',
-    tags: ['React.js', 'Tailwind CSS', 'JavaScript'],
+    tags: ['React.js', 'SCSS', 'Context API', 'LocalStorage', 'Axios'],
     category: 'Web Apps',
     live: 'https://blooddonationwebsite-nu.vercel.app/',
-    source: '#',
+    source: 'https://github.com/Junaidmunir02096/Blood-Donation-Website',
     featured: true,
     techStackDetails: ['React.js', 'Vite', 'SCSS', 'Context API', 'Axios', 'LocalStorage'],
     keyFeatures: [
@@ -31,7 +31,7 @@ export const projects = [
     tags: ['React.js', 'Redux Toolkit', 'Firebase'],
     category: 'Web Apps',
     live: 'https://schoolmahagementsystem.vercel.app',
-    source: '#',
+    source: 'https://github.com/Junaidmunir02096/School-mahagement-system',
     featured: true,
     techStackDetails: ['React.js', 'Redux Toolkit', 'Firebase', 'Tailwind CSS', 'Material UI', 'Recharts', 'Framer Motion', 'Vite'],
     keyFeatures: [
@@ -58,7 +58,7 @@ export const projects = [
     tags: ['Vue.js', 'Vuex', 'Tailwind CSS'],
     category: 'Web Apps',
     live: 'https://vue-js-e-commerce-project.vercel.app',
-    source: '#',
+    source: 'https://github.com/Junaidmunir02096/Vue-Js-E-commerce-Project',
     featured: false,
     techStackDetails: ['Vue.js', 'Vuex', 'Vue Router', 'Tailwind CSS', 'Axios', 'LocalStorage'],
     keyFeatures: [
@@ -84,7 +84,7 @@ export const projects = [
     tags: ['React Native', 'Expo SDK 54', 'Redux Toolkit'],
     category: 'Mobile Apps',
     live: '#',
-    source: '#',
+    source: 'https://github.com/Junaidmunir02096/Coffee-App',
     featured: true,
     techStackDetails: ['React Native', 'Expo SDK 54', 'Redux Toolkit', 'React Navigation', 'React Native SVG', 'Lottie Animations', 'Linear Gradient', 'JavaScript'],
     keyFeatures: [
