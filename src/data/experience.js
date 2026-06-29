@@ -1,38 +1,38 @@
 export const timeline = [
   {
     role: 'Frontend Developer',
-    company: 'Freelance & Remote',
-    period: '2023 – Present',
+    company: 'Enigmatix',
+    period: '2025 – 2026',
     color: 'primary',
-    desc: 'Designing and building high-performance React.js and Vue.js web applications for international clients. Delivering scalable SPAs, responsive UIs, and pixel-perfect implementations from Figma designs.',
+    desc: 'Worked as a Frontend Developer on multiple real-world client projects. Developed responsive UI components in React.js and Vue.js frameworks, collaborated with designers to implement premium interactive animations, and mastered client communication and project timeline management.',
     achievements: [
-      'Built 10+ production-grade web apps',
-      'Achieved <2s load times via code splitting & lazy loading',
-      'Integrated REST & GraphQL APIs'
+      'Developed responsive UI components in React.js and Vue.js frameworks',
+      'Collaborated with designers to implement interactive animations',
+      'Delivered multiple real-world client projects while managing timelines effectively'
     ]
   },
   {
-    role: 'Junior Frontend Developer',
-    company: 'Tech Startup (Lahore)',
-    period: '2022 – 2023',
+    role: 'Frontend Development Intern',
+    company: 'Enigmatix',
+    period: '2024 – 2025',
     color: 'secondary',
-    desc: 'Developed responsive UI components with React.js and Tailwind CSS. Collaborated with designers to implement interactive animations using Framer Motion and maintained clean, scalable codebases.',
+    desc: 'Completed a front-end development internship focusing on React.js, TypeScript, and modern web technologies. Built multiple custom projects to optimize frontend skills, learn API integration, and implement Axios-based API client methods.',
     achievements: [
-      'Improved page performance by 35%',
-      'Shipped Framer Motion animation library',
-      'Mentored 2 junior developers'
+      'Gained hands-on experience in React.js, TypeScript, and frontend technologies',
+      'Developed optimized projects to refine core frontend development skills',
+      'Mastered REST API integration and implemented Axios API client methods'
     ]
   },
   {
-    role: 'Frontend Intern',
-    company: 'Digital Agency',
-    period: '2021 – 2022',
+    role: 'Software Engineering Student',
+    company: 'The Islamia University of Bahawalpur',
+    period: '2023 – 2027 (Expected)',
     color: 'primary',
-    desc: 'Started my journey building websites using HTML, CSS, and vanilla JavaScript. Learned React fundamentals, component-based architecture, and modern best practices in web development.',
+    desc: 'Pursuing a Bachelor of Science in Software Engineering, establishing a robust foundation in computer science concepts, data structures, algorithms, and software development methodologies.',
     achievements: [
-      'Completed 5+ client website projects',
-      'Learned React & Vue.js foundations',
-      'Deployed apps on Vercel & Netlify'
+      'Maintained academic excellence in core engineering subjects',
+      'Built multiple full-stack and frontend personal projects (e.g. SAMS, Blood Donation Platform)',
+      'Certified proficiency in JavaScript and frontend application design'
     ]
   }
 ];

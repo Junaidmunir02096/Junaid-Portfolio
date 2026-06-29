@@ -64,9 +64,9 @@ const Hero = () => {
             <span className="material-symbols-outlined" style={{fontSize:'18px'}}>rocket_launch</span>
             View Projects
           </a>
-          <a href="#contact" className="btn-outline">
-            <span className="material-symbols-outlined" style={{fontSize:'18px'}}>mail</span>
-            Contact Me
+          <a href="/resume.pdf" download="Muhammad_Junaid_Munir_Resume.pdf" className="btn-outline">
+            <span className="material-symbols-outlined" style={{fontSize:'18px'}}>download</span>
+            Download Resume
           </a>
         </div>
 
@@ -94,14 +94,6 @@ const Hero = () => {
             alt="Muhammad Junaid Munir — Frontend Developer"
             className="hero__photo"
           />
-          <div className="hero__float-badge hero__float-badge--top">
-            <span className="material-symbols-outlined" style={{fontSize:'16px', color:'#8B5CF6'}}>code</span>
-            React.js
-          </div>
-          <div className="hero__float-badge hero__float-badge--bottom">
-            <span className="material-symbols-outlined" style={{fontSize:'16px', color:'#4cd7f6'}}>smartphone</span>
-            React Native
-          </div>
         </div>
       </div>
     </section>

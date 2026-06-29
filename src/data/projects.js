@@ -78,27 +78,29 @@ export const projects = [
   },
   {
     id: 4,
-    title: 'DataPulse Analytics Dashboard',
-    description: 'A comprehensive SaaS analytics dashboard featuring real-time charts, KPI tracking, revenue metrics, and exportable reports. Built with performance optimization for enterprise scale.',
-    image: '/project_dashboard.png',
-    tags: ['React.js', 'Tailwind CSS', 'JavaScript'],
-    category: 'UI/UX',
+    title: 'CoffeeApp — Premium React Native Coffee Ordering Application',
+    description: 'Developed a cross-platform coffee ordering application using React Native, Expo, Redux Toolkit, and React Navigation. Built a dynamic product catalog with category filtering, real-time search, product detail screens, favorites management, shopping cart functionality, and order history tracking.',
+    image: '/project_coffee.png',
+    tags: ['React Native', 'Expo SDK 54', 'Redux Toolkit'],
+    category: 'Mobile Apps',
     live: '#',
     source: '#',
     featured: true,
-    techStackDetails: ['React.js', 'Chart.js', 'Tailwind CSS', 'Context API', 'TypeScript'],
+    techStackDetails: ['React Native', 'Expo SDK 54', 'Redux Toolkit', 'React Navigation', 'React Native SVG', 'Lottie Animations', 'Linear Gradient', 'JavaScript'],
     keyFeatures: [
-      'Interactive KPI dashboard showing sales, revenue, and churn',
-      'Real-time charts with custom tooltips and zoom functions',
-      'Exportable reports (PDF & CSV format)',
-      'Multi-currency and date-range filters'
+      'Dynamic coffee and beans catalog with category-based filtering and search',
+      'Product detail screen with size-based pricing and favorite management',
+      'Redux-powered shopping cart with quantity controls and real-time badge updates',
+      'Order history and favorites management',
+      'Smooth navigation using Stack and Bottom Tab Navigation',
+      'Premium dark-themed UI with gradients, animations, SVGs, and responsive layouts'
     ],
     highlights: [
-      'Optimized rendering performance for datasets up to 10k rows',
-      'Clean custom chart components wrapping vanilla chart libraries',
-      'Fully customizable drag-and-drop widget layout'
+      'Designed a premium dark-themed UI using custom SVGs and Lottie animations',
+      'Implemented robust state management for the cart and user favorites using Redux Toolkit',
+      'Configured responsive screen layouts compatible with both iOS and Android platforms'
     ]
   },
 ];
 
-export const filters = ['All', 'Web Apps', 'UI/UX', 'Animations'];
+export const filters = ['All', 'Web Apps', 'Mobile Apps'];
