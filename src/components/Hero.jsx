@@ -39,7 +39,7 @@ const Hero = () => {
       <div className="hero__content">
         <div className="hero__badge">
           <span className="hero__badge-dot" />
-          Available for freelance work
+          Available for full-time roles
         </div>
 
         <h1 className="hero__headline text-gradient">
