@@ -111,7 +111,7 @@ const Contact = () => {
             <div className="contact__avail-dot" />
             <div>
               <p className="contact__avail-title">Currently Available</p>
-              <p className="contact__avail-sub">Open to freelance & remote roles</p>
+              <p className="contact__avail-sub">Open to full-time & remote roles</p>
             </div>
           </div>
         </div>
